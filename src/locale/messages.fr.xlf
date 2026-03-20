@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="fr" datatype="plaintext" original="ng2.template">
+    <body>
+      <trans-unit id="nav.view1" datatype="html">
+        <source>Vue 1</source>
+        <target>Vue 1</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.component.html</context>
+          <context context-type="linenumber">4</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="nav.view2" datatype="html">
+        <source>Vue 2</source>
+        <target>Vue 2</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.component.html</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="nav.view3" datatype="html">
+        <source>Vue 3</source>
+        <target>Vue 3</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.component.html</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="sidebar.design" datatype="html">
+        <source>Conception</source>
+        <target>Conception</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.component.html</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="sidebar.webComponents" datatype="html">
+        <source>Composants web</source>
+        <target>Composants web</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.component.html</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="sidebar.development" datatype="html">
+        <source>Développement</source>
+        <target>Développement</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.component.html</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="view1.title" datatype="html">
+        <source>Vue 1</source>
+        <target>Vue 1</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/view1/view1.component.html</context>
+          <context context-type="linenumber">2</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="view1.body" datatype="html">
+        <source>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</source>
+        <target>À titre d'exemple, voici un contenu de démonstration. Cette application prend désormais en charge le français comme langue d'interface. Vous pouvez remplacer ce texte par le contenu souhaité pour votre application.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/view1/view1.component.html</context>
+          <context context-type="linenumber">5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="error.notFound" datatype="html">
+        <source>Erreur 404 : Page non trouvée</source>
+        <target>Erreur 404 : Page non trouvée</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/error-routing/not-found/not-found.component.ts</context>
+          <context context-type="linenumber">4</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="error.serverError" datatype="html">
+        <source>Erreur 500 : Erreur interne du serveur</source>
+        <target>Erreur 500 : Erreur interne du serveur</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/error-routing/error/uncaught-error.component.ts</context>
+          <context context-type="linenumber">4</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

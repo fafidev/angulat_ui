@@ -1,13 +1,13 @@
 <igx-navbar class="navbar">
   <igx-avatar src="/assets/Logo.svg" [roundShape]="true" class="avatar"></igx-avatar>
   <button igxButton="flat" igxRipple routerLink="/view1" class="button">
-    View 1
+    <span i18n="@@nav.view1">Vue 1</span>
   </button>
   <button igxButton="flat" igxRipple routerLink="/view2" class="button">
-    View 2
+    <span i18n="@@nav.view2">Vue 2</span>
   </button>
   <button igxButton="flat" igxRipple routerLink="/view3" class="button">
-    View 3
+    <span i18n="@@nav.view3">Vue 3</span>
   </button>
 </igx-navbar>
 <div class="view-container">
@@ -24,7 +24,7 @@
     <igx-tree-node [expanded]="true">
       Sketch
     </igx-tree-node>
-    Design
+    <span i18n="@@sidebar.design">Conception</span>
   </igx-tree-node>
   <igx-tree-node [expanded]="true">
     <igx-tree-node [expanded]="true">
@@ -34,8 +34,8 @@
       Blazor
     </igx-tree-node>
     <igx-tree-node [expanded]="true">
-      Web components
+      <span i18n="@@sidebar.webComponents">Composants web</span>
     </igx-tree-node>
-    Development
+    <span i18n="@@sidebar.development">Développement</span>
   </igx-tree-node>
 </igx-tree>
